@@ -503,6 +503,7 @@ This page contains a full list of all configuration properties available in Scoo
 |`scoold.downvotes_enabled`<br/>Enable/disable negative votes. | `true` | `Boolean`|
 |`scoold.import_batch_size`<br/>Maximum number objects to read and send to Para when importing data from a backup. | `100` | `Integer`|
 |`scoold.import_via_s3_enabled`<br/>Enable/disable importing archives via S3 to overcome the request size limitations. | `false` | `Boolean`|
+|`scoold.export_page_size`<br/>Number of objects requested per export batch request, between 1 and 2000. | `1000` | `Integer`|
 |`scoold.connection_retries_max`<br/>Maximum number of connection retries to Para. | `10` | `Integer`|
 |`scoold.connection_retry_interval_sec`<br/>Para connection retry interval, in seconds. | `10` | `Integer`|
 |`scoold.rewrite_inbound_links_with_fqdn`<br/>If set, links to Scoold in emails will be replaced with a public-facing FQDN. | ` ` | `String`|
